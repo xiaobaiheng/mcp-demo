@@ -1,0 +1,41 @@
+{
+  "name": "simple-mcp-http",
+  "version": "1.0.0",
+  "description": "A simple MCP HTTP service with multiple tools",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "simple-mcp-http": "./bin/simple-mcp-http.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install-deps.js",
+    "start": "node bin/simple-mcp-http.js",
+    "test": "curl -f http://localhost:8000/health || echo 'Service not running'"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "http",
+    "sse",
+    "ai",
+    "tools"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/simple-mcp-http.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "simple_mcp_http.py",
+    "requirements.txt",
+    "bin/",
+    "scripts/",
+    "README.md"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}

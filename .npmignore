@@ -1,0 +1,26 @@
+# 开发文件
+.git/
+.gitignore
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 测试和构建
+node_modules/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# 部署相关（不需要发布到 npm）
+deploy.sh
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# 文档（可选，如果想包含就删除这行）
+.aone_copilot/
+.plan.md
