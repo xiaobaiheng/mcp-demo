@@ -1,0 +1,4 @@
+# MCP HTTP Service Dependencies
+mcp>=1.0.0
+starlette>=0.50.0
+uvicorn>=0.38.0
